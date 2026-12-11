@@ -14,7 +14,7 @@
 |------|-------------|
 | [Getting Started](Getting-Started) | Installation, authentication, and first run |
 | [Commands Reference](Commands-Reference) | Full documentation for `/google-ads-analyze`, `/google-ads-audit`, `/google-ads-optimize` |
-| [Google Ads Agent Skill](Google-Ads-Agent-Skill) | Domain knowledge skill — GAQL, API v22, campaign analysis, write safety |
+| [Google Ads Agent Skill](Google-Ads-Agent-Skill) | Domain knowledge skill — GAQL, API v26, campaign analysis, write safety |
 | [Configuration](Configuration) | Settings, environment variables, model selection |
 | [Related Projects](Related-Projects) | Ecosystem links — MiniAgent, advertising-hub, MCP servers, free scripts |
 

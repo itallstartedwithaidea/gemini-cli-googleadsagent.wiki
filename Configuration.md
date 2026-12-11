@@ -44,7 +44,7 @@ Settings, environment variables, and model selection for Gemini CLI with Google 
 
 | Variable | Description | Default |
 |----------|-------------|---------|
-| `GEMINI_MODEL` | Override default model (e.g., `gemini-2.5-flash`) | Auto (Gemini 3) |
+| `GEMINI_MODEL` | Override default model (e.g., `gemini-3.8-flash`) | Auto |
 | `GEMINI_CLI_HOME` | Override user config directory | `~/.gemini` |
 | `GEMINI_SANDBOX` | Sandbox mode: `true`, `false`, `docker`, `podman` | `false` |
 
@@ -63,13 +63,13 @@ Settings, environment variables, and model selection for Gemini CLI with Google 
 
 ```bash
 # Use a specific model via CLI flag
-gemini -m gemini-2.5-flash
+gemini -m gemini-3.8-flash
 
 # Or set via environment variable
-export GEMINI_MODEL="gemini-2.5-flash"
+export GEMINI_MODEL="gemini-3.8-flash"
 
 # Or use the /model command inside the prompt
-/model gemini-2.5-pro
+/model gemini-3.8-flash
 ```
 
 ### Available Models

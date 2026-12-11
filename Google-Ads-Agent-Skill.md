@@ -23,7 +23,7 @@ A domain-knowledge skill that Gemini CLI loads automatically when working in thi
 
 | Detail | Value |
 |--------|-------|
-| Google Ads API Version | **v22** (current) |
+| Google Ads API Version | **v26** (current) |
 | Query Language | **GAQL** (Google Ads Query Language) |
 | Authentication | OAuth 2.0 with refresh tokens |
 | Rate Limits | Basic Access: 15K operations/day, 4 requests/second |
