@@ -47,16 +47,16 @@ Production-tested scripts. Copy, paste, run in Google Ads:
 
 ## Live Tools (No Login Required)
 
-Available at [googleadsagent.ai](https://googleadsagent.ai):
+Available at [ahmeego.com](https://ahmeego.com):
 
 | Tool | Link |
 |------|------|
-| Buddy AI Agent & Analytics Auditor | [Launch](https://googleadsagent.ai/tools/auditor/app.html) |
-| Google Ads Campaign Builder | [Launch](https://googleadsagent.ai/tools/google-ads-builder/app.html) |
-| Google Ads Audit Engine | [Launch](https://googleadsagent.ai/tools/audit-engine/app.html) |
-| Social Media Ad Builder | [Launch](https://googleadsagent.ai/tools/social-media-builder/app.html) |
-| Keyword Analyzer | [Launch](https://googleadsagent.ai/tools/keyword-analyzer/app.html) |
+| Buddy AI Agent & Analytics Auditor | [Launch](https://ahmeego.com/tools/auditor/app.html) |
+| Google Ads Campaign Builder | [Launch](https://ahmeego.com/tools/google-ads-builder/app.html) |
+| Google Ads Audit Engine | [Launch](https://ahmeego.com/tools/audit-engine/app.html) |
+| Social Media Ad Builder | [Launch](https://ahmeego.com/tools/social-media-builder/app.html) |
+| Keyword Analyzer | [Launch](https://ahmeego.com/tools/keyword-analyzer/app.html) |
 
 ---
 
-**Built by [John Williams](https://github.com/itallstartedwithaidea)** — Team Lead, Paid Media @ Seer Interactive | Founder, [googleadsagent.ai](https://googleadsagent.ai) | Speaker, Hero Conf 2025 | Published, Search Engine Land
+**Built by [John Williams](https://github.com/itallstartedwithaidea)** — Team Lead, Paid Media @ Seer Interactive | Founder, [ahmeego.com](https://ahmeego.com) | Speaker, Hero Conf 2025 | Published, Search Engine Land
